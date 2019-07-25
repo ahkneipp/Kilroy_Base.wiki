@@ -5,8 +5,10 @@
 ### Here's how to fix it!
 
 What you will need:
-* 1x ~.1 μF (micro Farad) capacitor per noisy sensor
+* 1x ~.1 μF (micro Farad) capacitor
 * 2x Male 3-pin headers with 0.1 in pitch
 * Solder
 * Soldering Iron
 * More board
+
+[Imgur](https://i.imgur.com/86feT9W.png)
