@@ -1,1 +1,11 @@
-# Welcome to the master page for Software knowledge categories.
+# Software Wiki Table of Contents
+
+[Getting Started](Getting Started)
+
+[Teleop](Teleop)
+
+[Autonomous](Autonomous)
+
+[Drive-train](Drive-train)
+
+[Vision](Vision)
