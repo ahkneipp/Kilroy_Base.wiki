@@ -1,6 +1,6 @@
 # Software Wiki Table of Contents
 
-[Getting Started](Getting-Started)
+[Getting Started](Starting)
 
 [Teleop](Teleop)
 
