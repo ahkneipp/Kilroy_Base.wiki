@@ -1,3 +1,4 @@
 ### Contents
-[Software](Hardware)
+[Software](Software)
+
 [Hardware](Hardware)
