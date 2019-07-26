@@ -11,7 +11,8 @@ What you will need:
 * Soldering Iron
 * More board
 
-###How to fix it:
+### How to fix it:
+
 Your noise is probably coming from a high-current AC line running near to an analog signal line.
 It can be fixed by putting a [filter capacitor](http://www.learningaboutelectronics.com/Articles/Filter-capacitor.php) in the circuit, between the line carrying the noisy signal and ground.  Below is the circuit diagram for the filter.
 ![Noise Rejection Circuit Diagram](https://i.imgur.com/86feT9W.png)
