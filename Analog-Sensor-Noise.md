@@ -11,4 +11,4 @@ What you will need:
 * Soldering Iron
 * More board
 
-[Imgur](https://i.imgur.com/86feT9W.png)
+![Noise Rejection Circuit Diagram](https://i.imgur.com/86feT9W.png)
