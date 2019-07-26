@@ -6,7 +6,7 @@
 
 What you will need:
 * 1x ~.1 μF (micro Farad) capacitor
-* 2x Male 3-pin headers with 0.1 in pitch
+* 2x Male/female 3-pin headers with 0.1 in pitch
 * Solder
 * Soldering Iron
 * More board
